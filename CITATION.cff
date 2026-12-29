@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use or adapt unslop, please credit it like this."
+title: "anti-unslop (Antigravity adaptation of unslop)"
+type: software
+authors:
+  - given-names: Damir
+    family-names: Sokolovsky
+    alias: heydamir
+    website: "https://heydamir.design"
+repository-code: "https://github.com/Waleed178-del/anti-unslop"
+url: "https://heydamir.design/unslop"
+license: CC-BY-4.0
+abstract: "A Google Antigravity plugin and skill adapted from heydamir/unslop that turns vibecoded, AI-looking UI into a designed interface, originally by the creator of the Unslopping series on X."
+keywords:
+  - design
+  - ui
+  - antigravity
+  - skill
+  - plugin
+  - unslop

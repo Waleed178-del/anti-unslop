@@ -1,0 +1,27 @@
+{
+  "name": "anti-unslop",
+  "displayName": "Unslop",
+  "version": "1.0.0",
+  "description": "Turns vibecoded, AI-looking UI into a designed interface with its own character. Antigravity adaptation of unslop by Damir Sokolovsky (@heydamir).",
+  "category": "Design",
+  "suggestedPrompts": [
+    "Unslop this dashboard",
+    "Unslop the hero of https://example.com",
+    "Unslop my landing page and make the story video so I can post it"
+  ],
+  "keywords": [
+    "design",
+    "ui",
+    "unslop",
+    "frontend",
+    "antigravity",
+    "skill"
+  ],
+  "author": {
+    "name": "Damir Sokolovsky (original) / Waleed178-del (Antigravity port)",
+    "url": "https://github.com/heydamir/unslop"
+  },
+  "homepage": "https://github.com/Waleed178-del/anti-unslop",
+  "repository": "https://github.com/Waleed178-del/anti-unslop",
+  "license": "CC-BY-4.0"
+}
